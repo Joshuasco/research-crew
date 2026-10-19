@@ -10,8 +10,6 @@ __pycache__/
 *$py.class
 
 # Environment variables
-.env
-.env.local
 
 # Node / Frontend
 node_modules/
@@ -19,5 +17,9 @@ dist/
 
 # OS / Editor metadata
 .DS_Store
-.vscode/
 .idea/
+
+# Secrets and editor config (auto-run tasks were used to deliver malware)
+.env
+.env.local
+.vscode/
